@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="scoreboard">
+            <div class="player-score">
+                <h2>Player</h2>
+                <p id="playerScore">0</p>
+            </div>
+            <div class="game-title">PONG</div>
+            <div class="computer-score">
+                <h2>Computer</h2>
+                <p id="computerScore">0</p>
+            </div>
+        </div>
+
+        <canvas id="pongCanvas" width="800" height="400"></canvas>
+
+        <div class="instructions">
+            <p><strong>Controls:</strong> Arrow Keys (↑↓) or Mouse to move left paddle | Computer controls right paddle</p>
+            <p><strong>Objective:</strong> Score more points than the computer!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
