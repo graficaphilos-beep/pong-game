@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: 'Arial', sans-serif;
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 10px;
+}
+
+.player-score,
+.computer-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.player-score h2,
+.computer-score h2 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.player-score p,
+.computer-score p {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #00ff88;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.game-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #00ffff;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    flex: 1;
+    text-align: center;
+}
+
+#pongCanvas {
+    display: block;
+    background: linear-gradient(to bottom, #0a0e27 0%, #1a1f3a 100%);
+    border: 3px solid #00ffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3),
+                inset 0 0 20px rgba(0, 255, 255, 0.1);
+    cursor: none;
+}
+
+.instructions {
+    text-align: center;
+    max-width: 800px;
+    font-size: 0.9rem;
+    color: #cccccc;
+    margin-top: 10px;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+.instructions strong {
+    color: #00ff88;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    #pongCanvas {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .game-title {
+        font-size: 1.8rem;
+    }
+
+    .player-score p,
+    .computer-score p {
+        font-size: 2rem;
+    }
+
+    .instructions {
+        font-size: 0.8rem;
+    }
+}
